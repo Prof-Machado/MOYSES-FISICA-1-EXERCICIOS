@@ -48,3 +48,9 @@ python solucao.py
 | | | | |
 |:-:|:-:|:-:|:-:|
 | <a href="capitulo-02/exemplo-01/"><img src="capitulo-02/exemplo-01/resultado.png" width="200"><br><b>2.1</b> Velocidade instantânea na queda livre</a> | <a href="capitulo-02/exemplo-02/"><img src="capitulo-02/exemplo-02/resultado.png" width="200"><br><b>2.2</b> Derivada de uma função quadrática genérica</a> | <a href="capitulo-02/exemplo-03/"><img src="capitulo-02/exemplo-03/resultado.png" width="200"><br><b>2.3</b> O problema inverso (integração pela área)</a> | <a href="capitulo-02/exemplo-04/"><img src="capitulo-02/exemplo-04/resultado.png" width="200"><br><b>2.4</b> Freada uniforme de um carro</a> |
+
+### [CAPÍTULO 3 · MOVIMENTO BIDIMENSIONAL](capitulo-03/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-03/exemplo-01/"><img src="capitulo-03/exemplo-01/resultado.png" width="200"><br><b>3.1</b> Deslocamento relativo</a> | <a href="capitulo-03/exemplo-02/"><img src="capitulo-03/exemplo-02/resultado.png" width="200"><br><b>3.2</b> Queda livre do feixe atômico de césio</a> | <a href="capitulo-03/exemplo-03/"><img src="capitulo-03/exemplo-03/resultado.png" width="200"><br><b>3.3</b> Aceleração centrípeta da Lua</a> | <a href="capitulo-03/exemplo-04/"><img src="capitulo-03/exemplo-04/resultado.png" width="200"><br><b>3.4</b> Movimento circular uniformemente acelerado</a> |
