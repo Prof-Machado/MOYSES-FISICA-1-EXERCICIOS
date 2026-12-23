@@ -54,3 +54,11 @@ python solucao.py
 | | | | |
 |:-:|:-:|:-:|:-:|
 | <a href="capitulo-03/exemplo-01/"><img src="capitulo-03/exemplo-01/resultado.png" width="200"><br><b>3.1</b> Deslocamento relativo</a> | <a href="capitulo-03/exemplo-02/"><img src="capitulo-03/exemplo-02/resultado.png" width="200"><br><b>3.2</b> Queda livre do feixe atômico de césio</a> | <a href="capitulo-03/exemplo-03/"><img src="capitulo-03/exemplo-03/resultado.png" width="200"><br><b>3.3</b> Aceleração centrípeta da Lua</a> | <a href="capitulo-03/exemplo-04/"><img src="capitulo-03/exemplo-04/resultado.png" width="200"><br><b>3.4</b> Movimento circular uniformemente acelerado</a> |
+
+### [CAPÍTULO 4 · OS PRINCÍPIOS DA DINÂMICA](capitulo-04/)
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="capitulo-04/exemplo-01/"><img src="capitulo-04/exemplo-01/resultado.png" width="200"><br><b>4.1</b> Força-peso</a> | <a href="capitulo-04/exemplo-02/"><img src="capitulo-04/exemplo-02/resultado.png" width="200"><br><b>4.2</b> Plano inclinado sem atrito</a> | <a href="capitulo-04/exemplo-03/"><img src="capitulo-04/exemplo-03/resultado.png" width="200"><br><b>4.3</b> Funda — força centrípeta</a> |
+| <a href="capitulo-04/exemplo-04/"><img src="capitulo-04/exemplo-04/resultado.png" width="200"><br><b>4.4</b> Pressionando uma pedra com o dedo</a> | <a href="capitulo-04/exemplo-05/"><img src="capitulo-04/exemplo-05/resultado.png" width="200"><br><b>4.5</b> Reação à força-peso</a> | <a href="capitulo-04/exemplo-06/"><img src="capitulo-04/exemplo-06/resultado.png" width="200"><br><b>4.6</b> Reação da funda sobre a mão</a> |
+| <a href="capitulo-04/exemplo-07/"><img src="capitulo-04/exemplo-07/resultado.png" width="200"><br><b>4.7</b> Partícula em equilíbrio sobre mesa</a> | <a href="capitulo-04/exemplo-08/"><img src="capitulo-04/exemplo-08/resultado.png" width="200"><br><b>4.8</b> Plano inclinado com atrito</a> | <a href="capitulo-04/exemplo-09/"><img src="capitulo-04/exemplo-09/resultado.png" width="200"><br><b>4.9</b> Cavalo puxando uma pedra — 3ª lei</a> |
