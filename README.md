@@ -62,3 +62,10 @@ python solucao.py
 | <a href="capitulo-04/exemplo-01/"><img src="capitulo-04/exemplo-01/resultado.png" width="200"><br><b>4.1</b> Força-peso</a> | <a href="capitulo-04/exemplo-02/"><img src="capitulo-04/exemplo-02/resultado.png" width="200"><br><b>4.2</b> Plano inclinado sem atrito</a> | <a href="capitulo-04/exemplo-03/"><img src="capitulo-04/exemplo-03/resultado.png" width="200"><br><b>4.3</b> Funda — força centrípeta</a> |
 | <a href="capitulo-04/exemplo-04/"><img src="capitulo-04/exemplo-04/resultado.png" width="200"><br><b>4.4</b> Pressionando uma pedra com o dedo</a> | <a href="capitulo-04/exemplo-05/"><img src="capitulo-04/exemplo-05/resultado.png" width="200"><br><b>4.5</b> Reação à força-peso</a> | <a href="capitulo-04/exemplo-06/"><img src="capitulo-04/exemplo-06/resultado.png" width="200"><br><b>4.6</b> Reação da funda sobre a mão</a> |
 | <a href="capitulo-04/exemplo-07/"><img src="capitulo-04/exemplo-07/resultado.png" width="200"><br><b>4.7</b> Partícula em equilíbrio sobre mesa</a> | <a href="capitulo-04/exemplo-08/"><img src="capitulo-04/exemplo-08/resultado.png" width="200"><br><b>4.8</b> Plano inclinado com atrito</a> | <a href="capitulo-04/exemplo-09/"><img src="capitulo-04/exemplo-09/resultado.png" width="200"><br><b>4.9</b> Cavalo puxando uma pedra — 3ª lei</a> |
+
+### [CAPÍTULO 5 · APLICAÇÕES DAS LEIS DE NEWTON](capitulo-05/)
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="capitulo-05/exemplo-01/"><img src="capitulo-05/exemplo-01/resultado.png" width="200"><br><b>5.1</b> Bloco sobre plano com atrito, puxado em ângulo</a> | <a href="capitulo-05/exemplo-02/"><b>5.2</b> Par de blocos ligados por um fio</a> | <a href="capitulo-05/exemplo-03/"><img src="capitulo-05/exemplo-03/resultado.png" width="200"><br><b>5.3</b> Sistema de duas polias e dois fios</a> |
+| <a href="capitulo-05/exemplo-04/"><img src="capitulo-05/exemplo-04/resultado.png" width="200"><br><b>5.4</b> Pêndulo cônico</a> | <a href="capitulo-05/exemplo-05/"><img src="capitulo-05/exemplo-05/resultado.png" width="200"><br><b>5.5</b> Superelevação de curvas</a> | |
