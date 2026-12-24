@@ -75,3 +75,7 @@ python solucao.py
 | | | |
 |:-:|:-:|:-:|
 | <a href="capitulo-06/exemplo-01/"><img src="capitulo-06/exemplo-01/resultado.png" width="200"><br><b>6.1</b> Bola quicando elasticamente entre energia potencial e cinética</a> | <a href="capitulo-06/exemplo-02/"><b>6.2</b> Conservação da energia no pêndulo e na montanha-russa</a> | <a href="capitulo-06/exemplo-03/"><img src="capitulo-06/exemplo-03/resultado.png" width="200"><br><b>6.3</b> O potencial de Lennard-Jones</a> |
+
+### [CAPÍTULO 7 · CONSERVAÇÃO DA ENERGIA NO MOVIMENTO GERAL](capitulo-07/)
+
+Capítulo teórico (produto escalar, integral de linha, gradiente, campos e potência) — sem exemplos numerados no texto.
