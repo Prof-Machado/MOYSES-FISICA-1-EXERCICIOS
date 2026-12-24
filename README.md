@@ -24,7 +24,10 @@ MOYSES-EX/
     └── exemplo-NN/            ← Um exemplo por pasta
         ├── README.md         ← Enunciado, solução passo a passo e resultado
         ├── solucao.py        ← Código que faz as contas e gera a imagem (quando há)
-        └── resultado.png     ← Gráfico ou equação final
+        ├── resultado.png     ← Gráfico ou equação final
+        └── SOLUÇÃO/          ← Dossiê da solução em LaTeX
+            ├── solucao.tex
+            └── solucao.pdf
 ```
 
 ## Como rodar
