@@ -79,3 +79,9 @@ python solucao.py
 ### [CAPÍTULO 7 · CONSERVAÇÃO DA ENERGIA NO MOVIMENTO GERAL](capitulo-07/)
 
 Capítulo teórico (produto escalar, integral de linha, gradiente, campos e potência) — sem exemplos numerados no texto.
+
+### [CAPÍTULO 8 · CONSERVAÇÃO DO MOMENTO](capitulo-08/)
+
+| | |
+|:-:|:-:|
+| <a href="capitulo-08/exemplo-01/"><img src="capitulo-08/exemplo-01/resultado.png" width="200"><br><b>8.1</b> CM de placa triangular — intersecção das 3 medianas</a> | <a href="capitulo-08/exemplo-02/"><img src="capitulo-08/exemplo-02/resultado.png" width="200"><br><b>8.2</b> CM de placa trapezoidal — decomposição em dois triângulos</a> |
