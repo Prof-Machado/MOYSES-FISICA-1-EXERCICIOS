@@ -69,3 +69,9 @@ python solucao.py
 |:-:|:-:|:-:|
 | <a href="capitulo-05/exemplo-01/"><img src="capitulo-05/exemplo-01/resultado.png" width="200"><br><b>5.1</b> Bloco sobre plano com atrito, puxado em ângulo</a> | <a href="capitulo-05/exemplo-02/"><b>5.2</b> Par de blocos ligados por um fio</a> | <a href="capitulo-05/exemplo-03/"><img src="capitulo-05/exemplo-03/resultado.png" width="200"><br><b>5.3</b> Sistema de duas polias e dois fios</a> |
 | <a href="capitulo-05/exemplo-04/"><img src="capitulo-05/exemplo-04/resultado.png" width="200"><br><b>5.4</b> Pêndulo cônico</a> | <a href="capitulo-05/exemplo-05/"><img src="capitulo-05/exemplo-05/resultado.png" width="200"><br><b>5.5</b> Superelevação de curvas</a> | |
+
+### [CAPÍTULO 6 · TRABALHO E ENERGIA MECÂNICA](capitulo-06/)
+
+| | | |
+|:-:|:-:|:-:|
+| <a href="capitulo-06/exemplo-01/"><img src="capitulo-06/exemplo-01/resultado.png" width="200"><br><b>6.1</b> Bola quicando elasticamente entre energia potencial e cinética</a> | <a href="capitulo-06/exemplo-02/"><b>6.2</b> Conservação da energia no pêndulo e na montanha-russa</a> | <a href="capitulo-06/exemplo-03/"><img src="capitulo-06/exemplo-03/resultado.png" width="200"><br><b>6.3</b> O potencial de Lennard-Jones</a> |
