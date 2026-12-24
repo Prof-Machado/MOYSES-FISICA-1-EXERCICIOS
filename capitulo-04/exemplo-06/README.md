@@ -26,5 +26,9 @@ $$\boxed{-\mathbf{F}=\dfrac{mv^2}{r}\hat{\mathbf{r}}\ \ \text{(sobre o fio/mão)
 
 Este exemplo é qualitativo, uma aplicação direta da 3ª lei ao resultado vetorial já obtido no Exemplo 4.3; não há variável contínua nova a plotar. A imagem acima é apenas uma miniatura esquemática do par $\mathbf{F}$/$-\mathbf{F}$; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

@@ -30,5 +30,9 @@ $$\boxed{\mathbf{N}=-\mathbf{P}\ \ (\text{equilíbrio}),\quad \text{mas a reaç�
 
 Este exemplo é conceitual, uma única equação de equilíbrio sem variáveis contínuas a plotar. A imagem acima é apenas uma miniatura esquemática dos dois pares de forças; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

@@ -54,5 +54,9 @@ A imagem (com valores arbitrários de $a$ e $b$ só para ilustrar) mostra a áre
 
 Trata-se de uma dedução simbólica (sem números específicos do livro); a imagem acima é apenas ilustrativa, por isso não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

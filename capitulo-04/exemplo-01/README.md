@@ -34,5 +34,9 @@ $$\boxed{\mathbf{P}=m\mathbf{g}}$$
 
 Este exemplo é uma dedução direta e qualitativa, sem dados numéricos a calcular. A imagem acima é apenas uma miniatura ilustrativa da força-peso; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

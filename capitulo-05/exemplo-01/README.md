@@ -40,6 +40,10 @@ $$\boxed{F=\frac{P\sin\theta_e}{\cos(\theta-\theta_e)},\qquad F_{\min}=P\sin\the
 
 O gráfico mostra $F/P$ em função de $\theta$ para um bloco com $\theta_e=30°$ (ou seja, $\mu_e=\tan30°\approx0{,}577$), com o ponto de mínimo destacado exatamente em $\theta=\theta_e$.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

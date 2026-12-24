@@ -52,6 +52,10 @@ $$\boxed{a=\frac{2(m_2-2m_1)}{4m_1+m_2}g\ ,\qquad T=\frac{3m_1m_2}{4m_1+m_2}g\ ,
 
 O gráfico mostra $a/g$ em função da razão $x=m_2/m_1$, evidenciando a troca de sinal (de $m_1$ descendo para $m_1$ subindo) exatamente em $x=2$.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -46,6 +46,10 @@ $$t \approx 1,7\times10^{9}\ \text{anos}$$
 
 A curva mostra a fração $N(t)/N_0$ de $^{40}\text{K}$ restante ao longo do tempo; o ponto vermelho marca a amostra analisada, na fração $N(t)/N_0\approx0,41$ correspondente a $t\approx1,7\times10^9$ anos.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

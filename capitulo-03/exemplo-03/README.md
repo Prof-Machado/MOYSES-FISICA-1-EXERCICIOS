@@ -44,5 +44,9 @@ O gráfico (em escala logarítmica, já que os dois valores diferem por mais de 
 
 O resultado final é um número único (uma razão adimensional), sem trajetória ou curva a plotar; por isso não há `solucao.py` nesta pasta — a imagem acima é apenas um gráfico comparativo ilustrativo.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

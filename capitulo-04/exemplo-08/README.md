@@ -30,6 +30,10 @@ $$\boxed{|\mathbf{T}|=mg\sin\theta,\qquad N=mg\cos\theta}$$
 
 O gráfico mostra $T(\theta)/mg=\sin\theta$ e $N(\theta)/mg=\cos\theta$ para $\theta$ de $0°$ a $90°$: quanto mais inclinado o plano, mais atrito é exigido para o equilíbrio e menor é a reação normal disponível — por isso, a partir de certo ângulo (que depende do coeficiente de atrito máximo da superfície), o equilíbrio deixa de ser possível.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

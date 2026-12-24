@@ -44,5 +44,9 @@ $$\boxed{a=\frac{F}{m_A+m_B}\ ,\qquad T=\frac{m_A}{m_A+m_B}F}$$
 
 Esta é uma dedução puramente analítica, com relação linear entre as grandezas envolvidas e sem dados numéricos específicos a plotar; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

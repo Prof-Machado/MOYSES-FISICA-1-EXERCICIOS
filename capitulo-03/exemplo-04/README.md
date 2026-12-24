@@ -36,5 +36,9 @@ A imagem (com valores arbitrários de $\theta_0$, $\omega_0$ e $\alpha$, só par
 
 Trata-se de uma dedução simbólica, por analogia direta com o movimento retilíneo uniformemente acelerado, sem números específicos do livro; por isso não há `solucao.py` nesta pasta — a imagem acima é apenas ilustrativa.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

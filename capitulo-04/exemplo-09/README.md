@@ -48,5 +48,9 @@ $$\boxed{F_a'=F_c=F_p=F_a\ \ \text{(repouso ou movimento retilíneo uniforme)}}$
 
 Este exemplo é qualitativo, com equações gerais (sem valores numéricos atribuídos às massas ou acelerações) — o valor didático está na identificação dos quatro pares ação-reação. A imagem acima é um diagrama esquemático simples (redesenhado, não copiado da figura do livro) localizando as forças horizontais de cada par; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

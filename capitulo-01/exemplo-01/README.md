@@ -30,5 +30,9 @@ $$c \approx 3\times10^{10}\ \text{cm/s}$$
 
 ![Resultado](resultado.png)
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

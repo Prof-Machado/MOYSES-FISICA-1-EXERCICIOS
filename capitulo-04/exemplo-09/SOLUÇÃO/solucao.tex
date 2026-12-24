@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{textcomp}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Par\'a (UFPA)}
+\title{Curso de F\'isica B\'asica 1 --- Mec\^anica\\Cap\'itulo 4 \textperiodcentered\ Exemplo 4.9}
+\date{}
+
+\begin{document}
+\maketitle
+\sloppy
+
+\section*{Enunciado}
+Um cavalo puxa, por meio de uma corda, uma pedra ao longo de uma estrada horizontal. Considerando apenas as forças horizontais (as forças-peso e as reações normais de contato, verticais, não afetam a discussão), identifique todos os pares ação-reação envolvidos — na corda, no cavalo e na pedra, incluindo o atrito de cada um com o chão — e mostre que, se o conjunto se move com velocidade constante (ou está em repouso), todas essas forças têm a mesma magnitude.
+
+\section*{Solu\c{c}\~ao}
+\begin{enumerate}
+\item Há, ao todo, quatro pares ação-reação horizontais em jogo:
+
+\textbf{(a) Corda–cavalo:} o cavalo exerce sobre a corda a força de tração $\mathbf{F}_c$ (esforço muscular, transmitido à corda); pela 3ª lei, a corda exerce sobre o cavalo a reação $-\mathbf{F}_c$ ("a corda puxa o cavalo para trás").
+
+\textbf{(b) Corda–pedra:} a corda, esticada, exerce sobre a pedra a força $\mathbf{F}_p$; a pedra, pela 3ª lei, exerce sobre a corda a reação $-\mathbf{F}_p$.
+
+\textbf{(c) Cavalo–estrada (atrito):} o cavalo empurra o chão para trás com os cascos, exercendo força $-\mathbf{F}_a'$ sobre a estrada; pela 3ª lei, a estrada reage empurrando o cavalo para a frente com força $\mathbf{F}_a'$ — é esse atrito que de fato propele o cavalo (como caminhar: empurramos o chão para trás e ele nos impulsiona para a frente; por isso é mais difícil andar sobre gelo).
+
+\textbf{(d) Pedra–estrada (atrito):} como a pedra está sendo arrastada para a frente, o atrito da estrada sobre ela, $-\mathbf{F}_a$, se opõe ao movimento (aponta para trás); pela 3ª lei, a pedra exerce sobre a estrada a reação $\mathbf{F}_a$, para a frente.
+
+\item Aplicando a 2ª lei de Newton ao cavalo (massa $m_c$, aceleração $a_c$), cuja única força horizontal resultante é a soma do empurrão do chão com a reação da corda:
+
+
+\[F_a'-F_c=m_c a_c\]
+
+
+\item Aplicando a 2ª lei à corda (massa $m_{c0}$, aceleração $a_{c0}$), puxada pelo cavalo de um lado e pela pedra do outro:
+
+
+\[F_c-F_p=m_{c0}a_{c0}\]
+
+
+\item Aplicando a 2ª lei à pedra (massa $m_p$, aceleração $a_p$), puxada pela corda e freada pelo atrito com a estrada:
+
+
+\[F_p+F_a=m_p a_p\]
+
+
+\item Se cavalo, corda e pedra se movem solidariamente, com a mesma aceleração comum $a_c=a_{c0}=a_p=a$ — em particular, no regime de movimento retilíneo uniforme ou de repouso, em que $a=0$ — as três equações acima mostram imediatamente que
+
+
+\[F_a'=F_c=F_p=F_a\]
+
+
+isto é, todas as forças horizontais envolvidas têm a mesma magnitude nesse regime (o equilíbrio estático é apenas o caso particular $a=0$).
+
+\item Em particular, se a corda tiver massa desprezível ($m_{c0}\to0$), a equação do item 3 mostra que $F_c=F_p$ sempre — mesmo quando o sistema acelera —, o que justifica a simplificação usual de tratar fios e cordas "sem massa" como meros transmissores de força, sem alterar sua magnitude ao longo do fio.
+\end{enumerate}
+
+\section*{Resultado}
+
+\[\boxed{F_a'=F_c=F_p=F_a\ \ \text{(repouso ou movimento retilíneo uniforme)}}\]
+
+
+\end{document}

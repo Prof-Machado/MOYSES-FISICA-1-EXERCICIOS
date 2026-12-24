@@ -38,6 +38,10 @@ $$\boxed{v=\sqrt{rg\tan\theta}}$$
 
 O gráfico mostra $v(\theta)$, em km/h, para três raios de curva típicos ($r=50$, $100$ e $200\text{ m}$), com $\theta$ variando de $1°$ a $45°$: a velocidade ideal cresce em proporção direta com a raiz do raio da curva, para um mesmo ângulo.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

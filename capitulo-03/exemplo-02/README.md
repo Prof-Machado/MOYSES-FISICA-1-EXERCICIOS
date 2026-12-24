@@ -32,6 +32,10 @@ $$t \approx 6,67\times10^{-3}\ \text{s}, \qquad h \approx 2,2\times10^{-4}\ \tex
 
 O gráfico mostra a trajetória do feixe: no eixo horizontal, a distância percorrida (até 2 m); no eixo vertical, a queda em milímetros (fora de escala em relação ao eixo horizontal, para tornar visível a curvatura da parábola, que na realidade é extremamente achatada).
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -32,6 +32,10 @@ O código verifica numericamente, para um triângulo concreto ($A=(0,0)$, $B=(6,
 
 ![Resultado](resultado.png)
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

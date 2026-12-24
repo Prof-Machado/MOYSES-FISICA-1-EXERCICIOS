@@ -26,5 +26,9 @@ $$\boxed{E = T + U = \text{constante}, \quad U_{\max}\ (\text{pontos extremos, }
 
 Este exemplo é puramente descritivo no livro, sem valores numéricos de massa, altura, comprimento do pêndulo ou amplitude a plotar; não há `solucao.py` nesta pasta.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

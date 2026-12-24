@@ -40,6 +40,10 @@ $$\boxed{F(x) = \frac{12D}{a}\left[\left(\frac{a}{x}\right)^{13} - \left(\frac{a
 
 O gráfico mostra $U/D$ em função de $x/a$ (variáveis reduzidas adimensionais): o poço de potencial com mínimo exatamente em $x/a=1$, onde $U/D=-1$, flanqueado pelo ramo fortemente repulsivo para $x<a$ e pelo ramo atrativo, mais suave, para $x>a$.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -52,5 +52,9 @@ $$1\ \text{ano}\approx3\times10^{7}\ \text{s},\qquad 1\ \text{ano-luz}\approx9\t
 
 ![Resultado](resultado.png)
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ---
 Os enunciados estão resumidos/reescritos; o texto original está no livro.

@@ -48,6 +48,10 @@ $$\boxed{E = T + U = mgz_0 = \text{constante}, \quad \text{alternando entre } U_
 
 O gráfico usa $m=0{,}2\ \text{kg}$ e $z_0=5\ \text{m}$ (valores escolhidos para ilustrar o fenômeno). $T(t)$ e $U(t)$ oscilam em oposição de fase — cada uma vale zero exatamente quando a outra é máxima — enquanto a soma $E=T+U=mgz_0=9{,}8\ \text{J}$ permanece constante, mesmo atravessando os instantes de colisão com o chão.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

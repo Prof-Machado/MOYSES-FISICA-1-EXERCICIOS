@@ -52,6 +52,10 @@ $$v(1\,\text{s}) = 10\ \text{m/s}$$
 
 O gráfico mostra a parábola $x(t)=5t^2$ e as três secantes usadas (cinza para $\Delta t=1$ s, laranja para $0,1$ s, vermelho para $0,01$ s): à medida que $\Delta t$ diminui, a secante gira em torno do ponto $t=1$ s e se aproxima da reta tangente, cuja inclinação é a velocidade instantânea de $10$ m/s.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -42,6 +42,10 @@ $$\boxed{\tau=2\pi\sqrt{\frac{l\cos\theta}{g}}\ ,\qquad T=\frac{mg}{\cos\theta}}
 
 Para $l=1\text{ m}$ e $\theta=45°$ (com $\cos45°=\sqrt2/2$), o período vale $\tau\approx1{,}69\text{ s}$ — compatível com a estimativa de $\tau\approx1{,}7\text{ s}$ citada no livro para esse mesmo caso. O gráfico mostra $\tau(\theta)$ de $0°$ a $89°$, com a reta tracejada marcando o limite de pêndulo simples $\theta\to0°$.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

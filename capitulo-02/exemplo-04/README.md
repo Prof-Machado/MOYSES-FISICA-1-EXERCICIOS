@@ -40,6 +40,10 @@ $$a \approx -1,67\ \text{m/s}^2, \qquad \Delta x \approx 20,83\ \text{m}, \qquad
 
 O painel da esquerda mostra a velocidade $v(t)$ caindo linearmente de $60$ km/h a $0$, com os três instantes marcados (início da frenagem, $30$ km/h aos $5$ s, e parada aos $10$ s); o painel da direita mostra a posição $x(t)$ correspondente, uma parábola côncava para baixo, com os mesmos três instantes destacados.
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash
