@@ -85,3 +85,7 @@ Capítulo teórico (produto escalar, integral de linha, gradiente, campos e pot�
 | | |
 |:-:|:-:|
 | <a href="capitulo-08/exemplo-01/"><img src="capitulo-08/exemplo-01/resultado.png" width="200"><br><b>8.1</b> CM de placa triangular — intersecção das 3 medianas</a> | <a href="capitulo-08/exemplo-02/"><img src="capitulo-08/exemplo-02/resultado.png" width="200"><br><b>8.2</b> CM de placa trapezoidal — decomposição em dois triângulos</a> |
+
+### [CAPÍTULO 9 · COLISÕES](capitulo-09/)
+
+Capítulo com exemplos resolvidos apenas em prosa, sem numeração — sem exemplos numerados no texto.
