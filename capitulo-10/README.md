@@ -1,0 +1,3 @@
+# **CAPÍTULO 10 · GRAVITAÇÃO**
+
+Este capítulo do livro é majoritariamente histórico-narrativo (a evolução das ideias desde Ptolomeu até Newton) e de dedução geral (campo gravitacional de distribuições esféricas, massa reduzida, energia potencial de um sistema de partículas), organizado em subseções letradas (a), (b), (c)... em vez de "Exemplo N" numerado — por isso, seguindo o mesmo critério já usado nos Capítulos 7 e 9, este repositório não traz exercícios de capítulo para o Capítulo 10. Os 17 problemas numéricos deste capítulo já estão publicados no repositório [moyses-fisica-1](https://github.com/Prof-Machado/MOYSES-FISICA-1).

@@ -89,3 +89,7 @@ Capítulo teórico (produto escalar, integral de linha, gradiente, campos e pot�
 ### [CAPÍTULO 9 · COLISÕES](capitulo-09/)
 
 Capítulo com exemplos resolvidos apenas em prosa, sem numeração — sem exemplos numerados no texto.
+
+### [CAPÍTULO 10 · GRAVITAÇÃO](capitulo-10/)
+
+Capítulo histórico/dedutivo, sem exemplos numerados no texto.
