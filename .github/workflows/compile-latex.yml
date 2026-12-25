@@ -1,0 +1,29 @@
+name: Compila LaTeX
+
+on:
+  push:
+    paths:
+      - "**/*.tex"
+  pull_request:
+    paths:
+      - "**/*.tex"
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compila todos os .tex do repositório
+        run: |
+          fail=0
+          while IFS= read -r -d '' f; do
+            dir=$(dirname "$f"); name=$(basename "$f")
+            echo "::group::$f"
+            if ! (cd "$dir" && latexmk -pdf -interaction=nonstopmode -halt-on-error "$name"); then
+              echo "::error file=$f::Falhou ao compilar"
+              fail=1
+            fi
+            echo "::endgroup::"
+          done < <(find . -name '*.tex' -print0)
+          exit $fail
