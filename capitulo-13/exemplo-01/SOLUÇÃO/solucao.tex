@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 13 · Exemplo 13.1}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma nave isolada no espaço interplanetário (gravitação desprezível) é, enquanto os motores estão desligados, um bom referencial inercial. Ao ligar os propulsores, ela passa a ter aceleração constante $\mathbf A$ em relação às estrelas distantes. Pede-se a equação de movimento de um objeto solto dentro da cabine, do ponto de vista do referencial não inercial da nave, e a comparação com um elevador real na Terra, sujeito também ao campo gravitacional $\mathbf g$.
+
+\section*{Solução}
+\begin{enumerate}
+  \item Com os motores desligados, $\mathbf F=0$ sobre a nave, que é então um referencial inercial.
+
+  \item Ligados os motores, a nave acelera com $\mathbf A$ em relação a um referencial inercial externo. Da relação $\mathbf a'=\mathbf a-\mathbf A$ e de $m\mathbf a=\mathbf F$, obtém-se, para dentro da nave,
+  \[
+  m\mathbf a' = \mathbf F + \mathbf F_{in}, \qquad \mathbf F_{in}\equiv -m\mathbf A,
+  \]
+  a força inercial (fictícia), presente apenas por o referencial não ser inercial.
+
+  \item Para um objeto solto dentro da cabine isolada, $\mathbf F=0$, logo
+  \[
+  \mathbf a' = -\mathbf A,
+  \]
+  ou seja, o objeto "cai" dentro da nave com aceleração constante $-\mathbf A$, como se houvesse ali um campo gravitacional uniforme.
+
+  \item Se $A=g$, a experiência dentro da nave é indistinguível da experiência na superfície da Terra --- o conteúdo mecânico do princípio da equivalência.
+
+  \item Num elevador real, sujeito também ao peso $m\mathbf g$, e que acelera com $\mathbf A$ em relação ao solo,
+  \[
+  m\mathbf a' = m\mathbf g - m\mathbf A = m(\mathbf g-\mathbf A).
+  \]
+
+  \item O peso aparente, proporcional a $|\mathbf g-\mathbf A|$: aumenta quando o elevador acelera para cima ($|\mathbf g-\mathbf A|>g$), diminui quando acelera para baixo ($|\mathbf g-\mathbf A|<g$), e se anula no caso extremo da queda livre, $\mathbf A=\mathbf g$, quando $\mathbf a'=0$.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{m\mathbf a' = \mathbf F - m\mathbf A \quad\Longrightarrow\quad \text{(nave isolada): } \mathbf a'=-\mathbf A; \qquad \text{(elevador real): } \mathbf a'=\mathbf g-\mathbf A}
+\]
+
+\end{document}

@@ -96,3 +96,21 @@ Capítulo com exemplos resolvidos apenas em prosa, sem numeração — sem exemp
 ### [CAPÍTULO 10 · GRAVITAÇÃO](capitulo-10/)
 
 Capítulo histórico/dedutivo, sem exemplos numerados no texto.
+
+### [CAPÍTULO 11 · MOMENTO ANGULAR](capitulo-11/)
+
+| | |
+|:-:|:-:|
+| <a href="capitulo-11/exemplo-01/"><img src="capitulo-11/exemplo-01/resultado.png" width="200"><br><b>11.1</b> Disco girando preso a um fio puxado por um furo</a> | <a href="capitulo-11/exemplo-02/"><img src="capitulo-11/exemplo-02/resultado.png" width="200"><br><b>11.2</b> Torque de um binário de forças (haltere)</a> |
+
+### [CAPÍTULO 12 · ESTÁTICA DE CORPOS RÍGIDOS](capitulo-12/)
+
+| |
+|:-:|
+| <a href="capitulo-12/exemplo-01/"><img src="capitulo-12/exemplo-01/resultado.png" width="200"><br><b>12.1</b> Centro de gravidade por suspensão em dois pontos</a> |
+
+### [CAPÍTULO 13 · REFERENCIAIS NÃO INERCIAIS](capitulo-13/)
+
+| |
+|:-:|
+| <a href="capitulo-13/exemplo-01/"><img src="capitulo-13/exemplo-01/resultado.png" width="200"><br><b>13.1</b> Força inercial num foguete acelerado</a> |
